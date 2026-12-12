@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="floppy" viewBox="0 0 13 13">
+    <path fill="currentColor" fill-rule="evenodd" d="M0 0H12V1H13V13H0ZM1 1V12H2V7H11V12H12V1H11V5H3V1ZM4 1V4H8V1ZM9 1V4H10V1ZM3 8V12H10V8Z"/>
+  </symbol>
+</svg>

@@ -1,1 +1,10 @@
-В этой папке будут храниться изображения для статей, а токже фавиконы и иконка для смартфона
+# Фотографии с [Unsplash](https://unsplash.com/license)
+
+1. [Любопытство](https://unsplash.com/photos/laptop-with-code-on-dark-desk-3JTi3cg1s0Y)
+1. [Первый страх](https://unsplash.com/photos/an-open-empty-notebook-on-a-white-desk-next-to-an-iphone-and-a-macbook-pUAM5hPaCRI)
+1. [Первая победа](https://unsplash.com/photos/a-white-coffee-cup-and-saucer-with-sunlight-fOMQh9XRSP0)
+1. [Где сетка?](https://unsplash.com/photos/building-facade-with-grid-windows-83YDFeB9Sfs)
+1. [Есть опора](https://unsplash.com/photos/person-holding-pencil-over-open-notebook-pumhp8qcL-w)
+1. [Другой путь](https://unsplash.com/photos/a-path-through-a-forest-QRspGycSMjc)
+1. [Стало привычно](https://unsplash.com/photos/laptop-turned-on-beside-desk-lamp-turned-on-s1jiWXu6lHU)
+1. [В приключение](https://unsplash.com/photos/a-close-up-of-a-compass-on-a-map-vr2l22QEflY)
